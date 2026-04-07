@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jo.falah</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:Tahoma,Arial,sans-serif;
+      background:linear-gradient(180deg,#1d2712 0%,#11170b 100%);
+      color:#f4e7c7;
+    }
+    .container{width:min(1180px,92%);margin:auto}
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:24px 0;position:sticky;top:0;backdrop-filter:blur(10px);
+      background:rgba(17,23,11,.45);z-index:10
+    }
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand img{
+      width:56px;height:56px;border-radius:16px;object-fit:cover;
+      border:1px solid rgba(244,231,199,.2)
+    }
+    .brand h1{font-size:28px;letter-spacing:.4px}
+    .hero{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:34px;
+      align-items:center;padding:42px 0 34px
+    }
+    .hero-box,.about,.card,.modal-content{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(244,231,199,.12);
+      border-radius:28px;
+      box-shadow:0 18px 55px rgba(0,0,0,.22)
+    }
+    .hero-copy{padding:42px}
+    .eyebrow{
+      display:inline-block;padding:8px 14px;border-radius:999px;
+      background:rgba(244,231,199,.08);margin-bottom:16px;font-size:14px
+    }
+    .hero-copy h2{font-size:54px;line-height:1.1;margin-bottom:16px}
+    .hero-copy p{font-size:19px;line-height:1.9;color:#e5d9bc;margin-bottom:24px}
+    .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+    .btn,.size-btn,.choose-btn,.close-btn{
+      display:inline-block;padding:14px 24px;border-radius:999px;text-decoration:none;
+      font-weight:700;transition:.25s ease;border:1px solid rgba(244,231,199,.18);
+      cursor:pointer
+    }
+    .btn-primary,.choose-btn,.close-btn{background:#f4e7c7;color:#1d2712}
+    .btn-secondary{color:#f4e7c7;background:transparent}
+    .btn:hover,.size-btn:hover,.choose-btn:hover,.close-btn:hover{transform:translateY(-2px)}
+    .hero-visual{padding:20px}
+    .hero-visual img{
+      width:100%;height:520px;object-fit:cover;border-radius:24px;display:block
+    }
+    .about{
+      margin:18px 0 42px;padding:26px 28px;display:grid;grid-template-columns:1fr 1fr;gap:20px
+    }
+    .about h3{font-size:28px;margin-bottom:10px}
+    .about p{line-height:1.9;color:#e6dcc4}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:10px 0 18px}
+    .section-head h3{font-size:34px}
+    .section-head p{color:#d6c9aa}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:54px}
+    .card{overflow:hidden}
+    .card img{width:100%;height:420px;object-fit:cover;display:block;background:#2a2a2a}
+    .card-body{padding:18px}
+    .title{font-size:24px;margin-bottom:10px}
+    .desc{font-size:15px;line-height:1.8;color:#ddd1b5;min-height:54px;margin-bottom:16px}
+    .choose-btn{width:100%;text-align:center}
+    .whatsapp-float{
+      position:fixed;left:18px;bottom:18px;background:#25D366;color:white;
+      text-decoration:none;padding:14px 18px;border-radius:999px;font-weight:700;
+      box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:20
+    }
+    .modal{
+      position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;
+      align-items:center;justify-content:center;padding:20px;z-index:100
+    }
+    .modal.active{display:flex}
+    .modal-content{max-width:520px;width:100%;padding:28px;text-align:center}
+    .modal-title{font-size:28px;margin-bottom:8px}
+    .modal-text{color:#ddd1b5;line-height:1.8;margin-bottom:20px}
+    .sizes{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+    .size-btn{background:transparent;color:#f4e7c7;min-width:64px;text-align:center}
+    .close-btn{padding:12px 18px}
+    footer{border-top:1px solid rgba(244,231,199,.1);padding:22px 0 34px;color:#cabd9c;text-align:center}
+    @media (max-width: 980px){
+      .hero,.about,.grid{grid-template-columns:1fr}
+      .hero-copy h2{font-size:38px}
+      .hero-visual img,.card img{height:auto}
+    }
+  </style>
+</head>
+<body>
+  <a class="whatsapp-float" target="_blank" href="https://wa.me/962795474123?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%87%D9%88%D8%AF%D9%8A%D8%A7%D8%AA%20Jo.falah">واتساب</a>  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo.jpg" alt="Jo.falah logo">
+        <h1>Jo.falah</h1>
+      </div>
+      <a class="btn btn-secondary" href="#products">التشكيلة</a>
+    </header><section class="hero">
+  <div class="hero-box hero-copy">
+    <span class="eyebrow">Jordanian premium hoodies</span>
+    <h2>اختار الهودي ثم اختار المقاس</h2>
+    <p>
+      اضغط على المنتج اللي يعجبك، بعدها رح تطلع نافذة فيها المقاسات.
+      أول ما تختار المقاس، بيتحول الطلب مباشرة إلى واتساب مع اسم الهودي والمقاس.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#products">ابدأ الطلب</a>
+      <a class="btn btn-secondary" target="_blank" href="https://wa.me/962795474123?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%87%D9%88%D8%AF%D9%8A%D8%A7%D8%AA%20Jo.falah">تواصل واتساب</a>
+    </div>
+  </div>
+  <div class="hero-box hero-visual">
+    <img src="cover.jpg" alt="Jo.falah cover">
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h3>طريقة الطلب</h3>
+    <p>
+      اختار التصميم، وبعدها تظهر نافذة صغيرة فيها المقاسات: S و M و L و XL.
+      لما يضغط الزبون على المقاس، تنفتح محادثة واتساب جاهزة للطلب مباشرة.
+    </p>
+  </div>
+  <div>
+    <h3>واجهة أنظف</h3>
+    <p>
+      هيك صار عرض المنتجات أرتب وأفخم، لأنه بدل ما تظهر كل المقاسات طول الوقت،
+      بتطلع فقط بعد اختيار المنتج.
+    </p>
+  </div>
+</section>
+
+<section id="products">
+  <div class="section-head">
+    <div>
+      <h3>الهوديات</h3>
+      <p>اضغط على المنتج لفتح المقاسات</p>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <img src="hoodie1.jpg" alt="هودي صبر">
+      <div class="card-body">
+        <div class="title">هودي صبر</div>
+        <div class="desc">تصميم أخضر بطابع عربي فني، مناسب للعرض كقطعة مميزة داخل المجموعة.</div>
+        <button class="choose-btn" onclick="openSizes('هودي صبر')">اختيار المقاس</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="hoodie2.jpg" alt="هودي صنع في الأردن">
+      <div class="card-body">
+        <div class="title">هودي صنع في الأردن</div>
+        <div class="desc">قطعة سوداء بهوية أردنية واضحة، مناسبة للعرض كمنتج أساسي داخل البراند.</div>
+        <button class="choose-btn" onclick="openSizes('هودي صنع في الأردن')">اختيار المقاس</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="hoodie3.jpg" alt="هودي جيا جيا">
+      <div class="card-body">
+        <div class="title">هودي جيا جيا</div>
+        <div class="desc">تصميم غنائي بطابع بصري قوي، يعطي تنوع داخل المجموعة ويشد الانتباه بسرعة.</div>
+        <button class="choose-btn" onclick="openSizes('هودي جيا جيا')">اختيار المقاس</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="hoodie4.jpg" alt="هودي الصقر">
+      <div class="card-body">
+        <div class="title">هودي الصقر</div>
+        <div class="desc">قطعة بطابع تراثي وهيبة واضحة، مثالية لإبراز الهوية والفخامة بنفس الوقت.</div>
+        <button class="choose-btn" onclick="openSizes('هودي الصقر')">اختيار المقاس</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="hoodie5.jpg" alt="هودي الأردن إلي">
+      <div class="card-body">
+        <div class="title">هودي الأردن إلي</div>
+        <div class="desc">نسخة على خلفية رمادية بتكوين قوي وواضح، مناسبة للعرض كقطعة عصرية شبابية.</div>
+        <button class="choose-btn" onclick="openSizes('هودي الأردن إلي')">اختيار المقاس</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="hoodie6.jpg" alt="هودي الأردن إلي نسخة ثانية">
+      <div class="card-body">
+        <div class="title">هودي الأردن إلي</div>
+        <div class="desc">نسخة ثانية من نفس الفكرة، مناسبة إذا بدك تعرض أكثر من زاوية أو إصدار للتصميم نفسه.</div>
+        <button class="choose-btn" onclick="openSizes('هودي الأردن إلي')">اختيار المقاس</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© Jo.falah — WhatsApp: +962795474123</footer>
+
+  </div>  <div class="modal" id="sizeModal">
+    <div class="modal-content">
+      <div class="modal-title" id="modalProductName">اختيار المقاس</div>
+      <div class="modal-text">اختر المقاس المناسب، وبعدها سيتم تحويلك مباشرة إلى واتساب.</div>
+      <div class="sizes">
+        <a class="size-btn" href="#" onclick="sendToWhatsApp('S'); return false;">S</a>
+        <a class="size-btn" href="#" onclick="sendToWhatsApp('M'); return false;">M</a>
+        <a class="size-btn" href="#" onclick="sendToWhatsApp('L'); return false;">L</a>
+        <a class="size-btn" href="#" onclick="sendToWhatsApp('XL'); return false;">XL</a>
+      </div>
+      <button class="close-btn" onclick="closeSizes()">إغلاق</button>
+    </div>
+  </div>  <script>
+    let selectedProduct = '';
+    const whatsappNumber = '962795474123';
+
+    function openSizes(productName) {
+      selectedProduct = productName;
+      document.getElementById('modalProductName').textContent = productName;
+      document.getElementById('sizeModal').classList.add('active');
+    }
+
+    function closeSizes() {
+      document.getElementById('sizeModal').classList.remove('active');
+    }
+
+    function sendToWhatsApp(size) {
+      const message = `مرحبا، بدي أطلب ${selectedProduct} مقاس ${size} من Jo.falah`;
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    }
+
+    window.addEventListener('click', function(e) {
+      const modal = document.getElementById('sizeModal');
+      if (e.target === modal) {
+        closeSizes();
+      }
+    });
+  </script></body>
+</html>
